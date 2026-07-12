@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slice It — Fraction Pie Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<div class="stage">
+  <div class="brand"><span>🥧</span><h1>Slice It</h1></div>
+  <p class="tagline">a fraction pie workshop</p>
+
+  <div class="card" id="card">
+    <div class="topRow">
+      <div class="levelBadge" id="levelBadge">Level 1</div>
+      <button class="soundToggle" id="soundToggle" title="Toggle sound" aria-label="Toggle sound">🔊</button>
+      <div class="scoreBadge" id="scoreBadge">★ 0</div>
+    </div>
+
+    <div class="recipeCard">
+      <div class="label">Target Fraction</div>
+      <div class="fraction">
+        <div class="fracNum"><span id="targetNum">1</span><div class="fracLine"></div><span id="targetDen">4</span></div>
+        <span style="font-size:1.4rem;">of the pie</span>
+      </div>
+    </div>
+
+    <div class="pieWrap">
+      <svg id="pieSvg" width="260" height="260" viewBox="0 0 300 300"></svg>
+    </div>
+
+    <div class="btnRow">
+      <button class="btn remove" id="removeBtn">➖ Remove Piece</button>
+      <button class="btn add" id="addBtn">➕ Add Piece</button>
+    </div>
+
+    <div class="feedback" id="feedback">Add pieces until you match the target.</div>
+
+    <div class="progress" id="progress"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
